@@ -266,7 +266,7 @@ body {
 
 @media (max-width: 760px) {
   body {
-    padding: 0px 0px 12px;
+    padding: 0px 0px 0px;
     overflow-x: hidden;
   }
 
